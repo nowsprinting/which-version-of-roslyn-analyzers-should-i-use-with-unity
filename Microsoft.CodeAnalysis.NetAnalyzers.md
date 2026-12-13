@@ -5,7 +5,9 @@
 
 | Version | Microsoft.CodeAnalysis.CSharp | Unity 2020.2 | Unity 2021.2 | Unity 2022.2 | Unity 6000.0 |
 |---------|-------------------------------|:------------:|:------------:|:------------:|:------------:|
+| [11.0.101](https://www.nuget.org/packages/Microsoft.CodeAnalysis.NetAnalyzers/11.0.101) | 4.14.0.0 | ❌ | ❌ | ❌ | ❌ |
 | [11.0.100](https://www.nuget.org/packages/Microsoft.CodeAnalysis.NetAnalyzers/11.0.100) | 4.14.0.0 | ❌ | ❌ | ❌ | ❌ |
+| [10.0.405](https://www.nuget.org/packages/Microsoft.CodeAnalysis.NetAnalyzers/10.0.405) | 3.11.0.0 | ❌ | ❌ | ✅ | ✅ |
 | [10.0.404](https://www.nuget.org/packages/Microsoft.CodeAnalysis.NetAnalyzers/10.0.404) | 3.11.0.0 | ❌ | ❌ | ✅ | ✅ |
 | [10.0.403](https://www.nuget.org/packages/Microsoft.CodeAnalysis.NetAnalyzers/10.0.403) | 3.11.0.0 | ❌ | ❌ | ✅ | ✅ |
 | [10.0.402](https://www.nuget.org/packages/Microsoft.CodeAnalysis.NetAnalyzers/10.0.402) | 3.11.0.0 | ❌ | ❌ | ✅ | ✅ |
@@ -20,6 +22,7 @@
 | [10.0.202](https://www.nuget.org/packages/Microsoft.CodeAnalysis.NetAnalyzers/10.0.202) | 3.11.0.0 | ❌ | ❌ | ✅ | ✅ |
 | [10.0.201](https://www.nuget.org/packages/Microsoft.CodeAnalysis.NetAnalyzers/10.0.201) | 3.11.0.0 | ❌ | ❌ | ✅ | ✅ |
 | [10.0.200](https://www.nuget.org/packages/Microsoft.CodeAnalysis.NetAnalyzers/10.0.200) | 3.11.0.0 | ❌ | ❌ | ✅ | ✅ |
+| [10.0.116](https://www.nuget.org/packages/Microsoft.CodeAnalysis.NetAnalyzers/10.0.116) | 3.11.0.0 | ❌ | ❌ | ✅ | ✅ |
 | [10.0.115](https://www.nuget.org/packages/Microsoft.CodeAnalysis.NetAnalyzers/10.0.115) | 3.11.0.0 | ❌ | ❌ | ✅ | ✅ |
 | [10.0.114](https://www.nuget.org/packages/Microsoft.CodeAnalysis.NetAnalyzers/10.0.114) | 3.11.0.0 | ❌ | ❌ | ✅ | ✅ |
 | [10.0.113](https://www.nuget.org/packages/Microsoft.CodeAnalysis.NetAnalyzers/10.0.113) | 3.11.0.0 | ❌ | ❌ | ✅ | ✅ |
