@@ -4,8 +4,11 @@
 > You can install [Microsoft.VisualStudio.Threading.Analyzers as a UPM package](https://openupm.com/packages/org.nuget.microsoft.visualstudio.threading.analyzers/) converted by UnityNuGet.
 
 | Version | Microsoft.CodeAnalysis.CSharp | Unity 2020.2 | Unity 2021.2 | Unity 2022.2 | Unity 6000.0 |
-|---------|-------------------------------|--------------|--------------|--------------|--------------|
+|---------|-------------------------------|:------------:|:------------:|:------------:|:------------:|
+| [18.13.4](https://www.nuget.org/packages/Microsoft.VisualStudio.Threading.Analyzers/18.13.4) | 4.11.0.0 | ❌ | ❌ | ❌ | ❌ |
 | [18.12.1](https://www.nuget.org/packages/Microsoft.VisualStudio.Threading.Analyzers/18.12.1) | 4.11.0.0 | ❌ | ❌ | ❌ | ❌ |
+| [18.7.139](https://www.nuget.org/packages/Microsoft.VisualStudio.Threading.Analyzers/18.7.139) | 4.11.0.0 | ❌ | ❌ | ❌ | ❌ |
+| [18.7.65](https://www.nuget.org/packages/Microsoft.VisualStudio.Threading.Analyzers/18.7.65) | 4.11.0.0 | ❌ | ❌ | ❌ | ❌ |
 | [18.7.23](https://www.nuget.org/packages/Microsoft.VisualStudio.Threading.Analyzers/18.7.23) | 3.11.0.0 | ❌ | ❌ | ✅ | ✅ |
 | [17.14.15](https://www.nuget.org/packages/Microsoft.VisualStudio.Threading.Analyzers/17.14.15) | 3.11.0.0 | ❌ | ❌ | ✅ | ✅ |
 | [17.13.61](https://www.nuget.org/packages/Microsoft.VisualStudio.Threading.Analyzers/17.13.61) | 3.11.0.0 | ❌ | ❌ | ✅ | ✅ |
