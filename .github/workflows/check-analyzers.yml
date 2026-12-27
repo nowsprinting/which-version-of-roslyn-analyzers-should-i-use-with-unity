@@ -14,7 +14,7 @@ on:
 jobs:
   check-versions:
     runs-on: ubuntu-slim
-    timeout-minutes: 10
+    timeout-minutes: 20
     permissions:
       contents: write
       pull-requests: write
