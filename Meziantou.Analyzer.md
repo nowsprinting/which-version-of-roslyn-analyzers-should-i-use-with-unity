@@ -5,6 +5,11 @@
 
 | Version | Microsoft.CodeAnalysis.CSharp | Unity 2020.2 | Unity 2021.2 | Unity 2022.2 | Unity 6000.0 |
 |---------|-------------------------------|:------------:|:------------:|:------------:|:------------:|
+| [3.0.364](https://www.nuget.org/packages/Meziantou.Analyzer/3.0.364) | 5.0.0.0 | ❌ | ❌ | ❌ | ❌ |
+| [3.0.363](https://www.nuget.org/packages/Meziantou.Analyzer/3.0.363) | 5.0.0.0 | ❌ | ❌ | ❌ | ❌ |
+| [3.0.362](https://www.nuget.org/packages/Meziantou.Analyzer/3.0.362) | 5.0.0.0 | ❌ | ❌ | ❌ | ❌ |
+| [3.0.361](https://www.nuget.org/packages/Meziantou.Analyzer/3.0.361) | 5.0.0.0 | ❌ | ❌ | ❌ | ❌ |
+| [3.0.360](https://www.nuget.org/packages/Meziantou.Analyzer/3.0.360) | 5.0.0.0 | ❌ | ❌ | ❌ | ❌ |
 | [3.0.359](https://www.nuget.org/packages/Meziantou.Analyzer/3.0.359) | 5.0.0.0 | ❌ | ❌ | ❌ | ❌ |
 | [3.0.358](https://www.nuget.org/packages/Meziantou.Analyzer/3.0.358) | 5.0.0.0 | ❌ | ❌ | ❌ | ❌ |
 | [3.0.357](https://www.nuget.org/packages/Meziantou.Analyzer/3.0.357) | 5.0.0.0 | ❌ | ❌ | ❌ | ❌ |
