@@ -5,6 +5,7 @@
 
 | Version | Microsoft.CodeAnalysis.CSharp | Unity 2020.2 | Unity 2021.2 | Unity 2022.2 | Unity 6000.0 |
 |---------|-------------------------------|:------------:|:------------:|:------------:|:------------:|
+| [5.1.1](https://www.nuget.org/packages/Roslynator.Analyzers/5.1.1) | 3.8.0.0 | ❌ | ✅ | ✅ | ✅ |
 | [5.1.0](https://www.nuget.org/packages/Roslynator.Analyzers/5.1.0) | 3.8.0.0 | ❌ | ✅ | ✅ | ✅ |
 | [5.0.1](https://www.nuget.org/packages/Roslynator.Analyzers/5.0.1) | 3.8.0.0 | ❌ | ✅ | ✅ | ✅ |
 | [5.0.0](https://www.nuget.org/packages/Roslynator.Analyzers/5.0.0) | 3.8.0.0 | ❌ | ✅ | ✅ | ✅ |
